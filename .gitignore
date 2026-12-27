@@ -1,0 +1,35 @@
+# CCS / TI build outputs
+Debug/
+Release/
+*.obj
+*.out
+*.hex
+*.map
+*.d
+*.mk
+*.opt
+*linkInfo.xml
+ccsObjs.opt
+
+# CCS auto-generated caches & IDE metadata
+.clangd
+.launches/
+.metadata/
+*.idx
+*.log
+
+# Multisim security copy / backups
+*(Security copy)*
+*~
+*.bak
+*.tmp
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Large media (distributed via GitHub Releases)
+*.mp4
+*.HMI
