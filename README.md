@@ -6,7 +6,7 @@
 ![Display](https://img.shields.io/badge/Display-TJC%20800%C3%97480%20Capacitive-green?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
-> **基于 MSP430FR2355 的双模式数字频谱分析仪**（电子设计竞赛培训任务 14，2026.07 独立完成）。双极性输入经 BNC 50 Ω 端接、AD823 电平抬升（+1.25 V 偏置，中点码 2048）送入片内 12 位 SAR ADC；TI DSPLib 定点 2048 点 FFT 后，通过陶晶驰 TJC8048X543 800×480 电容触摸屏实时显示频谱（mV / dBV 双单位切换）、峰值与 SFDR。
+> **基于 MSP430FR2355 的双模式数字频谱分析仪**。双极性输入经 BNC 50 Ω 端接、AD823 电平抬升（+1.25 V 偏置，中点码 2048）送入片内 12 位 SAR ADC；TI DSPLib 定点 2048 点 FFT 后，通过陶晶驰 TJC8048X543 800×480 电容触摸屏实时显示频谱（mV / dBV 双单位切换）、峰值与 SFDR。
 > **低速模式** 20.48 ksps × 2048 点（10 Hz–7 kHz，分辨率 10 Hz）；**高速模式** 用 Timer_B1 `OUTMOD_3` 产生 32 个相位、每相位 64 个脉冲的 64 kHz 触发序列，以 **64 ksps 实际采样率实现 2.048 Msps 等效交织采样**（1 kHz–100 kHz，分辨率 1 kHz）；针对异步时钟累积误差，改接 **外部 24.576 MHz 有源晶振**并采用 **等精度测频 + CCR0 小数累加 ±1 补偿**，使 70 kHz 输入下 SFDR 由约 **20 dB 提升至 68.9 dB**（要求 > 60 dB）。
 >
 > **A dual-mode digital spectrum analyzer on MSP430FR2355**: 12-bit SAR ADC + AD823 50 Ω/bias front-end, TI DSPLib Q15 2048-point FFT, TJC 800×480 touch display with mV/dBV switch, peak & SFDR readout. Beyond 20.48 ksps real-time sampling (10 Hz–7 kHz), it achieves **2.048 Msps equivalent-time interleaved sampling** from a 64 ksps ADC, with an external 24.576 MHz crystal and equal-precision frequency measurement + fractional CCR0 compensation lifting the 70 kHz SFDR from ~20 dB to **68.9 dB**.
